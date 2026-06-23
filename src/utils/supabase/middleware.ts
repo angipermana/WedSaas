@@ -13,7 +13,9 @@ const PROTECTED_PREFIXES = [
   '/builder',
   '/clients',
   '/white-label',
+  '/admin',
 ]
+
 
 // Route-route yang hanya boleh diakses tanpa auth (redirect ke dashboard jika sudah login)
 const AUTH_ROUTES = ['/login', '/register']
